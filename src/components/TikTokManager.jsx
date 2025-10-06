@@ -6,8 +6,6 @@ import {
 import { FaHashtag, FaUserCircle, FaInstagram, FaLinkedin, FaTiktok, FaHeart, FaRegHeart, FaHistory } from 'react-icons/fa';
 import { MdVerified } from 'react-icons/md';
 import axios from 'axios';
-// Temporär - sollte aus env kommen
-import { APIFY_API_TOKEN } from '../config/secrets';
 
 function TikTokManager() {
   const [searchType, setSearchType] = useState('hashtag');
