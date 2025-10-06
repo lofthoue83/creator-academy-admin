@@ -54,8 +54,9 @@ function TikTokManager() {
     
     try {
       // Call our backend API instead of Apify directly
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
       const response = await axios.post(
-        'http://localhost:3001/api/tiktok/search',
+        `${API_URL}/api/tiktok/search`,
         {
           searchType,
           searchQuery,
